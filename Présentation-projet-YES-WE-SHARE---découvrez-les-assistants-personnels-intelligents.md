@@ -1,4 +1,5 @@
 Welcome to the team intelligent personal assistants!
+
 ![les-assistants-personnels-int](http://zupimages.net/viewer.php?id=19/37/35wh.png)
 
 *** what is it ? ***
