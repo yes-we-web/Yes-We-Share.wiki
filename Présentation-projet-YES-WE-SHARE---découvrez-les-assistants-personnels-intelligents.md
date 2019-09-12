@@ -42,7 +42,7 @@ for
 -> connected objects
 -> mobile phones
 
-* * * * * * * * * * * * * * * * * * * 
+* 
 Aujourd'hui
 nous vous présentons donc l'assistant personnel intelligent
 pour
