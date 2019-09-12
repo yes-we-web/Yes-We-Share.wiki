@@ -1,6 +1,7 @@
-Welcome to the team intelligent personal assistants!
+![img-assistant-personnel](http://zupimages.net/viewer.php?id=19/37/35wh.png)
 
-![les-assistants-personnels-int](http://zupimages.net/viewer.php?id=19/37/35wh.png)
+# Welcome to the team intelligent personal assistants!
+
 
 *** what is it ? ***
 
@@ -20,7 +21,7 @@ So, does that tell you that you are being presented with a little demo of the po
 Let's go!
 
 ____________________________________________________
-[version FR ]
+## [version FR ]
 Parler de l’informatique sans l’IA est devenu quasi inexistant tellement nous en retrouvons dans tous les domaines aujourd’hui (santé, business, particulier).
 
 l’intelligence artificielle a fait ses preuves et trouve sa place dans notre quotidien. 
@@ -36,6 +37,7 @@ Leurs principaux bénéfices: vous faire gagner du temps (précieux on le sait) 
 Alors, est-ce que cela vous dit qu’on vous présente une petite démo des possibles ?
 C’est parti!
 ___________________________________________________
+## [demonstration today ]
 Today we present you the intelligent personal assistant
 for
 -> the computer
